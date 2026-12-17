@@ -18,9 +18,8 @@ RAM chiếm vỏn vẹn hơn **100 MB**.
 
 ## 🔐 Tính năng nâng cao – Riêng tư & truyền tải tốc độ cao
 
-- 🛡️ **Trò chuyện bí mật – End-to-End Encryption (E2EE)**: Mã hóa đầu cuối giữa các tài khoản ZaloCA. Nội dung tin nhắn được mã hóa ngay trên thiết bị người gửi và chỉ được giải mã trên thiết bị người nhận. Ngay cả Zalo cũng không thể đọc được nội dung. Yêu cầu cả hai bên cùng sử dụng ZaloCA.
 - 🚀 **Truyền file P2P dung lượng lớn**: Gửi file trực tiếp giữa hai máy tính, không cần tải file lên máy chủ Zalo, không bị giới hạn bởi dung lượng gửi file thông thường của Zalo. Tối ưu tốc độ truyền tải thông qua kết nối P2P và Cloudflare Tunnel, hỗ trợ truyền file lớn nhanh chóng, an toàn và tiện lợi.
-
+- Remote qua giao thức E2ee
 ## 🔒 Bảo mật
 
 - Phiên đăng nhập và dữ liệu cài đặt được **mã hóa**, chỉ mở được trên đúng máy và tài khoản Windows của bạn.
@@ -28,5 +27,3 @@ RAM chiếm vỏn vẹn hơn **100 MB**.
 - **Mã hóa đầu cuối E2EE** cho Trò chuyện bí mật, bảo vệ nội dung trao đổi giữa hai người dùng ZaloCA.
 
 ---
-
-© Homita · Hotline: 0906.988.186
